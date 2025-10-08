@@ -1,8 +1,0 @@
-package Opgave_8A;
-
-public class HelloWorld {
-    public static void main(String[] args) {
-        System.out.println("Hello World");
-        System.out.println("hej");
-    }
-}
